@@ -1,0 +1,8 @@
+{
+  "disabled_plugins": [
+    "failing-demo",
+    "slow-demo"
+  ],
+  "timeout_seconds": 2.0,
+  "max_workers": 4
+}
